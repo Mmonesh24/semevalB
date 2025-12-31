@@ -1,0 +1,15 @@
+# Datasets
+*.parquet
+*.csv
+
+# Model Weights
+saved_model/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+
+# Local config
+.env
